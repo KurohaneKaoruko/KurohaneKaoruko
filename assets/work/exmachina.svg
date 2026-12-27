@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212" role="img" aria-labelledby="title desc">
+  <title id="title">ExMachina</title>
+  <desc id="desc">用文档约定智能体的分工与协作</desc>
+  <style>
+    text { font: 500 28px system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif }
+    @media (max-width: 580px) {
+      text { font-size: 45px }
+      .heading { transform: translate(-11px, -22px) scale(1.21) }
+      .illustration { transform: translateX(91px) }
+    }
+    @keyframes orbit { to { stroke-dashoffset: -534 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .orbit { animation: orbit 10s linear infinite }
+    }
+  </style>
+  <clipPath id="edge"><rect width="1200" height="212" rx="16"/></clipPath>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="212" fill="#171719"/>
+    <g class="illustration">
+    <defs>
+      <ellipse id="loop" rx="75" ry="54"/>
+      <radialGradient id="nucleus" cx="28%" cy="24%" r="85%">
+        <stop stop-color="#ffb8a0"/><stop offset=".35" stop-color="#ff584b"/><stop offset=".73" stop-color="#fa3939"/><stop offset="1" stop-color="#921518"/>
+      </radialGradient>
+    </defs>
+    <g transform="translate(940 108) rotate(-26)">
+      <ellipse rx="278" ry="31" stroke="#ff5252" stroke-width="1.8" fill="none"/>
+      <g fill="none" stroke="#eeece6" stroke-opacity=".84" stroke-width="1.55">
+      <use href="#loop" transform="translate(132 0) rotate(30)"/>
+      <use href="#loop" transform="translate(131.11 10.8) rotate(35.86)"/>
+      <use href="#loop" transform="translate(128.44 21.45) rotate(40.14)"/>
+      <use href="#loop" transform="translate(124.04 31.81) rotate(42.98)"/>
+      <use href="#loop" transform="translate(117.96 41.74) rotate(44.58)"/>
+      <use href="#loop" transform="translate(110.28 51.1) rotate(45.22)"/>
+      <use href="#loop" transform="translate(101.12 59.78) rotate(45.21)"/>
+      <use href="#loop" transform="translate(90.58 67.65) rotate(44.92)"/>
+      <use href="#loop" transform="translate(78.82 74.6) rotate(44.73)"/>
+      <use href="#loop" transform="translate(66 80.54) rotate(45)"/>
+      <use href="#loop" transform="translate(52.28 85.39) rotate(46.08)"/>
+      <use href="#loop" transform="translate(37.86 89.09) rotate(48.27)"/>
+      <use href="#loop" transform="translate(22.92 91.59) rotate(51.81)"/>
+      <use href="#loop" transform="translate(7.68 92.84) rotate(56.87)"/>
+      <use href="#loop" transform="translate(-7.68 92.84) rotate(63.54)"/>
+      <use href="#loop" transform="translate(-22.92 91.59) rotate(71.81)"/>
+      <use href="#loop" transform="translate(-37.86 89.09) rotate(81.6)"/>
+      <use href="#loop" transform="translate(-52.28 85.39) rotate(92.75)"/>
+      <use href="#loop" transform="translate(-66 80.54) rotate(105)"/>
+      <use href="#loop" transform="translate(-78.82 74.6) rotate(118.06)"/>
+      <use href="#loop" transform="translate(-90.58 67.65) rotate(131.59)"/>
+      <use href="#loop" transform="translate(-101.12 59.78) rotate(145.21)"/>
+      <use href="#loop" transform="translate(-110.28 51.1) rotate(158.55)"/>
+      <use href="#loop" transform="translate(-117.96 41.74) rotate(171.25)"/>
+      <use href="#loop" transform="translate(-124.04 31.81) rotate(182.98)"/>
+      <use href="#loop" transform="translate(-128.44 21.45) rotate(193.48)"/>
+      <use href="#loop" transform="translate(-131.11 10.8) rotate(202.52)"/>
+      <use href="#loop" transform="translate(-132 0) rotate(210)"/>
+      <use href="#loop" transform="translate(-131.11 -10.8) rotate(215.86)"/>
+      <use href="#loop" transform="translate(-128.44 -21.45) rotate(220.14)"/>
+      <use href="#loop" transform="translate(-124.04 -31.81) rotate(222.98)"/>
+      <use href="#loop" transform="translate(-117.96 -41.74) rotate(224.58)"/>
+      <use href="#loop" transform="translate(-110.28 -51.1) rotate(225.22)"/>
+      <use href="#loop" transform="translate(-101.12 -59.78) rotate(225.21)"/>
+      <use href="#loop" transform="translate(-90.58 -67.65) rotate(224.92)"/>
+      <use href="#loop" transform="translate(-78.82 -74.6) rotate(224.73)"/>
+      <use href="#loop" transform="translate(-66 -80.54) rotate(225)"/>
+      <use href="#loop" transform="translate(-52.28 -85.39) rotate(226.08)"/>
+      <use href="#loop" transform="translate(-37.86 -89.09) rotate(228.27)"/>
+      <use href="#loop" transform="translate(-22.92 -91.59) rotate(231.81)"/>
+      <use href="#loop" transform="translate(-7.68 -92.84) rotate(236.87)"/>
+      <use href="#loop" transform="translate(7.68 -92.84) rotate(243.54)"/>
+      <use href="#loop" transform="translate(22.92 -91.59) rotate(251.81)"/>
+      <use href="#loop" transform="translate(37.86 -89.09) rotate(261.6)"/>
+      <use href="#loop" transform="translate(52.28 -85.39) rotate(272.75)"/>
+      <use href="#loop" transform="translate(66 -80.54) rotate(285)"/>
+      <use href="#loop" transform="translate(78.82 -74.6) rotate(298.06)"/>
+      <use href="#loop" transform="translate(90.58 -67.65) rotate(311.59)"/>
+      <use href="#loop" transform="translate(101.12 -59.78) rotate(325.21)"/>
+      <use href="#loop" transform="translate(110.28 -51.1) rotate(338.55)"/>
+      <use href="#loop" transform="translate(117.96 -41.74) rotate(351.25)"/>
+      <use href="#loop" transform="translate(124.04 -31.81) rotate(362.98)"/>
+      <use href="#loop" transform="translate(128.44 -21.45) rotate(373.48)"/>
+      <use href="#loop" transform="translate(131.11 -10.8) rotate(382.52)"/>
+      </g>
+      <ellipse rx="222" ry="138" fill="none" stroke="#ebeae4" stroke-opacity=".3" stroke-dasharray="4 8"/>
+      <g fill="#ff4d46"><circle cx="222" cy="0" r="5"/><circle cx="209.97" cy="44.81" r="3"/><circle cx="175.19" cy="84.76" r="3"/><circle cx="121.42" cy="115.53" r="5"/><circle cx="54.5" cy="133.78" r="3"/><circle cx="-18.33" cy="137.53" r="3"/><circle cx="-89.18" cy="126.38" r="5"/><circle cx="-150.36" cy="101.53" r="3"/><circle cx="-195.24" cy="65.68" r="3"/><circle cx="-218.97" cy="22.71" r="5"/><circle cx="-218.97" cy="-22.71" r="3"/><circle cx="-195.24" cy="-65.68" r="3"/><circle cx="-150.36" cy="-101.53" r="5"/><circle cx="-89.18" cy="-126.38" r="3"/><circle cx="-18.33" cy="-137.53" r="3"/><circle cx="54.5" cy="-133.78" r="5"/><circle cx="121.42" cy="-115.53" r="3"/><circle cx="175.19" cy="-84.76" r="3"/><circle cx="209.97" cy="-44.81" r="5"/></g>
+      <circle r="38" fill="url(#nucleus)"/>
+      <ellipse rx="278" ry="31" pathLength="1000" class="orbit" fill="none" stroke="#ff514a" stroke-width="18" stroke-linecap="round" stroke-dasharray="1 499" stroke-dashoffset="-34"/>
+      <path d="M-278 0a278 31 0 0 0 556 0" stroke="#ff6255" stroke-width="2" fill="none"/>
+    </g>
+    </g>
+    <g class="heading" fill="#f7f6f2">
+      <path aria-label="ExMachina" transform="translate(49.88 102) scale(0.073000 -0.073000)" d="M70 0V700H515V593H188V406H487V299H188V107H520V0ZM536 0 721 249 539 494H670L793 322H810L932 494H1063L882 249L1066 0H933L810 175H793L669 0ZM1115 0V700H1335L1475 79H1492L1632 700H1852V0H1738V615H1721L1582 0H1385L1246 615H1229V0ZM2097 -14Q2044 -14 2002 4Q1960 23 1936 58Q1912 93 1912 143Q1912 194 1936 228Q1960 262 2003 279Q2046 296 2101 296H2246V327Q2246 367 2221 391Q2197 416 2145 416Q2095 416 2069 392Q2043 369 2034 331L1931 365Q1943 404 1969 436Q1995 468 2039 488Q2084 508 2147 508Q2244 508 2299 459Q2355 410 2355 319V123Q2355 93 2383 93H2424V0H2345Q2309 0 2286 18Q2263 36 2263 67V69H2246Q2240 55 2225 35Q2210 15 2179 1Q2148 -14 2097 -14ZM2115 78Q2173 78 2209 111Q2246 144 2246 201V211H2108Q2070 211 2047 194Q2024 178 2024 147Q2024 115 2048 97Q2072 78 2115 78ZM2699 -14Q2628 -14 2570 16Q2512 46 2478 103Q2445 160 2445 240V254Q2445 334 2478 391Q2512 448 2570 478Q2628 508 2699 508Q2770 508 2821 483Q2871 457 2902 414Q2933 371 2942 317L2833 294Q2829 326 2814 352Q2798 378 2771 393Q2743 408 2702 408Q2661 408 2628 390Q2595 372 2576 337Q2557 302 2557 252V242Q2557 192 2576 157Q2595 122 2628 104Q2661 86 2702 86Q2764 86 2796 118Q2828 150 2836 200L2945 175Q2933 123 2902 80Q2871 37 2821 11Q2770 -14 2699 -14ZM3007 0V700H3119V428H3136Q3145 446 3162 463Q3180 480 3210 491Q3240 502 3286 502Q3343 502 3386 477Q3430 451 3454 405Q3479 359 3479 296V0H3367V287Q3367 348 3337 378Q3306 407 3252 407Q3190 407 3155 366Q3119 326 3119 250V0ZM3570 0V494H3682V0ZM3626 557Q3594 557 3573 578Q3551 598 3551 631Q3551 665 3573 685Q3594 706 3626 706Q3658 706 3680 685Q3701 665 3701 631Q3701 598 3680 578Q3658 557 3626 557ZM3778 0V494H3888V424H3905Q3918 452 3953 477Q3987 502 4057 502Q4114 502 4157 477Q4201 451 4225 405Q4250 359 4250 296V0H4138V287Q4138 348 4108 378Q4077 407 4023 407Q3961 407 3926 366Q3890 326 3890 250V0ZM4494 -14Q4441 -14 4399 4Q4357 23 4333 58Q4309 93 4309 143Q4309 194 4333 228Q4357 262 4400 279Q4443 296 4498 296H4643V327Q4643 367 4618 391Q4594 416 4542 416Q4492 416 4466 392Q4440 369 4431 331L4328 365Q4340 404 4366 436Q4392 468 4436 488Q4481 508 4544 508Q4641 508 4696 459Q4752 410 4752 319V123Q4752 93 4780 93H4821V0H4742Q4706 0 4683 18Q4660 36 4660 67V69H4643Q4637 55 4622 35Q4607 15 4576 1Q4545 -14 4494 -14ZM4512 78Q4570 78 4606 111Q4643 144 4643 201V211H4505Q4467 211 4444 194Q4421 178 4421 147Q4421 115 4445 97Q4469 78 4512 78Z"/>
+      <path transform="translate(428.8 61)" d="M1 32 32 1M3 1h29v29" fill="none" stroke="#ff504c" stroke-width="5"/>
+    </g>
+    <text x="56" y="165" fill="#d5d4d2">用文档约定智能体的分工与协作</text>
+  </g>
+</svg>
