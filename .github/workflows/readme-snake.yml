@@ -17,8 +17,8 @@ jobs:
         with:
           github_user_name: KurohaneKaoruko
           outputs: |
-            dist/assets/snake/github-snake.svg
-            dist/assets/snake/github-snake-dark.svg?palette=github-dark
+            dist/assets/snake/github-snake.svg?color_snake=#19191c&color_dots=#efefed,#ffd4cf,#ff958b,#f04a46,#b5202a
+            dist/assets/snake/github-snake-dark.svg?color_snake=#f7f5ef&color_dots=#24262a,#572b31,#9f363d,#ef4c4c,#ff978b
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

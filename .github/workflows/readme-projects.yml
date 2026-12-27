@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      # 按 star 数取前 6 个非 fork 仓库，渲染成 HUD 卡片面板
+      # 生成深浅两版星标排行，排除 fork、归档仓库和个人主页本身
       - name: Generate projects panel
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
