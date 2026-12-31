@@ -31,7 +31,7 @@
     <text x="390" y="42" class="summary">为长篇小说写作设计的智能体预设</text>
     <text x="773" y="42" class="language">JavaScript</text>
     <use href="#star" x="946" y="34" class="star"/>
-    <text x="1004" y="42" text-anchor="end" class="count">18</text>
+    <text x="1004" y="42" text-anchor="end" class="count">19</text>
   </g>
   <g transform="translate(0 151)">
     <path d="M36 0H1004" stroke="#dededc"/>
